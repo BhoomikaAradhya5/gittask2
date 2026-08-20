@@ -1,2 +1,3 @@
 modified file3 in master
+modified file3 of folder1 in first branch
 
